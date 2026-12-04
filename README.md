@@ -9,3 +9,25 @@ Application web de suivi de tâches réalisée en HTML, CSS et JavaScript.
 | M2 CSS | feature-css | style.css | Souleymane Ouattara | balbora2006 |
 | M3 JavaScript | feature-js | script.js | Souleymane Ouattara | balbora2006 |
 | M4 Intégration | feature-readme | README.md | Souleymane Ouattara | balbora2006 |
+
+## Intégration continue
+
+![CI](https://github.com/balbora2006/groupe-07-taches/actions/workflows/ci.yml/badge.svg)
+
+Le pipeline GitHub Actions vérifie la syntaxe PHP et exécute les tests automatisés à chaque push ou Pull Request.
+
+## Docker
+
+Construire et démarrer l'application avec Docker Compose :
+
+```bash
+docker compose up -d --build
+```
+
+Ouvrir ensuite : http://localhost:8080
+
+Arrêter l'application :
+
+```bash
+docker compose down
+```
