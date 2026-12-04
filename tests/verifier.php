@@ -10,5 +10,5 @@ if (strpos($html, 'id="liste-taches"') === false) exit(1);
 if (strpos($html, 'id="compteur"') === false) exit(1);
 if (strpos($css, '.terminee') === false) exit(1);
 if (strpos($js, 'ajouterTache') === false) exit(1);
-echo "OK : structure et scripts verifies.\n";
+echo "OK : structure et scripts verifies avec succes.\n";
 exit(0);
